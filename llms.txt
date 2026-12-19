@@ -2,7 +2,7 @@
 
 > DataTribe Collective is an independent community in Finland where people build data and AI projects, review each other’s work and share results at technical meetups.
 
-Founded in 2023. Engineers, domain experts and career changers take part. See LinkedIn and Meetup for event announcements.
+Founded in 2023. See LinkedIn and Meetup for event announcements.
 
 ## Community
 
@@ -16,13 +16,31 @@ Founded in 2023. Engineers, domain experts and career changers take part. See Li
 
 - [Partnerships](https://www.datatribecollective.com/#partners)
 
+- [Learning](https://www.datatribecollective.com/learning.html)
+
+- [Mentorship](https://www.datatribecollective.com/mentorship.html)
+
+- [Events](https://www.datatribecollective.com/events.html)
+
+- [Partnerships](https://www.datatribecollective.com/partnerships.html)
+
+- [01 / Spaceflight simulation](https://www.datatribecollective.com/orion-digital-twin.html)
+
+- [02 / Data engineering](https://www.datatribecollective.com/helsinki-in-motion.html)
+
+- [03 / Applied research](https://www.datatribecollective.com/relate.html)
+
+- [04 / Sports analytics](https://www.datatribecollective.com/reading-the-premier-league.html)
+
 ## Selected work
 
-- [Helsinki in motion](https://datatribe.substack.com/p/building-a-real-time-transport-lakehouse) by Oleg Ivantsov. How do you turn two million vehicle updates into a record of how Helsinki moves? Follow the data from live positions to a transport lakehouse.
+- [Orion digital twin](https://github.com/datatribe-collective-labs/telemetry) How closely can a simulation follow Orion around the Moon? Compare the model’s flight path with NASA/JPL data from Artemis II and explore simulated battery charge, temperature and radio contact. [Repository](https://github.com/datatribe-collective-labs/telemetry). Contributors [Rafaela Schroeder](https://github.com/rkschroeder), [Eveliina Vesala](https://github.com/eveliinavesala)
 
-- [RELATE](https://github.com/datatribe-collective-labs/agritech) by DataTribe Collective Labs. Which crops grow well together? Explore a proposed planting system that combines soil, weather and plant data using Airflow and PostgreSQL.
+- [Helsinki in motion](https://datatribe.substack.com/p/building-a-real-time-transport-lakehouse) How do you turn two million vehicle updates into a record of how Helsinki moves? Follow the data from live positions to a transport lakehouse. Article by Oleg Ivantsov. [Repository](https://github.com/oiivantsov/transport-streaming-lakehouse). Contributors [Oleg Ivantsov](https://github.com/oiivantsov)
 
-- [Reading the Premier League](https://datatribe.substack.com/p/football-analytics) by Matthew Utti & Krishna Annugula. What can a season of football tell us beyond the final score? Start with match data and follow the team’s engineering decisions.
+- [RELATE](https://github.com/datatribe-collective-labs/agritech) Which crops grow well together? Explore a proposed planting system that combines soil, weather and plant data using Airflow and PostgreSQL. [Repository](https://github.com/datatribe-collective-labs/agritech). Contributors [Matthew Utti](https://github.com/fredie7), [Jana Lumi](https://github.com/JanaLumi), [Kwabena Owusu Asante](https://github.com/kowusuasante)
+
+- [Reading the Premier League](https://datatribe.substack.com/p/football-analytics) What can a season of football tell us beyond the final score? Start with match data and follow the team’s engineering decisions. Article by Matthew Utti & Krishna Annugula. [Repository](https://github.com/datatribe-collective-labs/football-analytics). Contributors [Matthew Utti](https://github.com/fredie7), [Chanukya Pekala](https://github.com/chanukyapekala)
 
 ## Participate
 
