@@ -4,13 +4,20 @@ const track = viewport.firstElementChild
 const still = matchMedia('(prefers-reduced-motion: reduce)')
 let offset = 0, span = 0, last = 0, resume = 0, frameId = 0
 let pointer = null, origin = 0, visible = false
+let paused = still.matches, dragged = false, startX = 0, startY = 0
+function setBandPaused(value) {
+  paused = value
+  resume = 0
+  viewport.setAttribute('aria-label', 'Partner logos. ' + (paused ? 'Resume' : 'Pause') + ' scrolling with a click, tap, Enter or Space. Drag or use arrow keys to scroll.')
+  syncBand()
+}
 function renderBand() {
   if (!span) return
   offset = (offset % span + span) % span
   track.style.transform = 'translate3d(' + -offset + 'px,0,0)'
 }
 function tickBand(now) {
-  if (last && now > resume && pointer === null && document.activeElement !== viewport) {
+  if (last && now > resume && pointer === null) {
     offset += span * Math.min(now - last, 60) / 36000
     renderBand()
   }
@@ -20,7 +27,7 @@ function tickBand(now) {
 function syncBand() {
   cancelAnimationFrame(frameId)
   last = 0
-  if (visible && !still.matches && !document.hidden) frameId = requestAnimationFrame(tickBand)
+  if (visible && !paused && !document.hidden) frameId = requestAnimationFrame(tickBand)
 }
 new ResizeObserver(() => {
   const width = track.firstElementChild.getBoundingClientRect().width
@@ -29,7 +36,8 @@ new ResizeObserver(() => {
   renderBand()
 }).observe(track.firstElementChild)
 new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; syncBand() }).observe(viewport)
-still.addEventListener('change', syncBand)
+setBandPaused(paused)
+still.addEventListener('change', () => setBandPaused(still.matches))
 document.addEventListener('visibilitychange', syncBand)
 function moveBand(delta) {
   offset += delta
@@ -40,18 +48,25 @@ viewport.addEventListener('pointerdown', e => {
   if (!e.isPrimary || e.button !== 0) return
   e.preventDefault()
   pointer = e.pointerId
-  origin = e.clientX
+  dragged = false
+  startX = origin = e.clientX
+  startY = e.clientY
   viewport.setPointerCapture(pointer)
 })
 viewport.addEventListener('pointermove', e => {
   if (pointer !== e.pointerId) return
+  if (!dragged && Math.hypot(e.clientX - startX, e.clientY - startY) < 6) return
+  dragged = true
   moveBand(origin - e.clientX)
   origin = e.clientX
 })
 viewport.addEventListener('lostpointercapture', e => {
   if (pointer !== e.pointerId) return
   pointer = null
-  moveBand(0)
+  if (dragged) moveBand(0)
+})
+viewport.addEventListener('click', e => {
+  if (!dragged || e.detail === 0) setBandPaused(!paused)
 })
 viewport.addEventListener('wheel', e => {
   const dx = e.shiftKey && !e.deltaX ? e.deltaY : e.deltaX
@@ -60,6 +75,11 @@ viewport.addEventListener('wheel', e => {
   moveBand(dx * (e.deltaMode === 1 ? 16 : 1))
 }, {passive:false})
 viewport.addEventListener('keydown', e => {
+  if (e.key === 'Enter' || e.key === ' ') {
+    e.preventDefault()
+    if (!e.repeat) setBandPaused(!paused)
+    return
+  }
   if (!['ArrowLeft','ArrowRight'].includes(e.key)) return
   e.preventDefault()
   moveBand((e.key === 'ArrowLeft' ? -1 : 1) * span / 6)
