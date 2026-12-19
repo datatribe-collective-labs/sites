@@ -96,16 +96,8 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 //meet up update
 // ====================================
-// UPDATE THIS BLOCK FOR EACH NEW MEETUP
-// Set it to null between events: the ribbon and the meetup card are
-// then hidden, leaving nothing in their place.
-// ====================================
-const upcomingEvent = {
-  title: "Data & AI Exchange: Helsinki",
-  date: "Thu, Dec 3, 2026 · 17:00–19:30",
-  address: "Innovation Home Kamppi, Kansakoulukatu 3, 00100 Helsinki",
-  eventUrl: "https://www.meetup.com/datatribe-meetup-group/events/317284529/"
-};
+// Only display current events announced on DataTribe Meetup or LinkedIn.
+const upcomingEvent = null;
 // ====================================
 // Only the ribbon exists on every page; the meetup card is on
 // events.html only.
