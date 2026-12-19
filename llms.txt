@@ -36,7 +36,7 @@ Founded in 2023. See LinkedIn and Meetup for event announcements.
 
 - [Orion digital twin](https://github.com/datatribe-collective-labs/telemetry) How closely can a simulation follow Orion around the Moon? Compare the model’s flight path with NASA/JPL data from Artemis II and explore simulated battery charge, temperature and radio contact. [Repository](https://github.com/datatribe-collective-labs/telemetry). Contributors [Rafaela Schroeder](https://github.com/rkschroeder), [Eveliina Vesala](https://github.com/eveliinavesala)
 
-- [Helsinki in motion](https://datatribe.substack.com/p/building-a-real-time-transport-lakehouse) How do you turn two million vehicle updates into a record of how Helsinki moves? Follow the data from live positions to a transport lakehouse. Article by Oleg Ivantsov. [Repository](https://github.com/oiivantsov/transport-streaming-lakehouse). Contributors [Oleg Ivantsov](https://github.com/oiivantsov)
+- [Helsinki in motion](https://datatribe.substack.com/p/building-a-real-time-transport-lakehouse) How do you turn two million vehicle updates into a record of how Helsinki moves? Follow the data from live positions to a transport lakehouse. [Repository](https://github.com/oiivantsov/transport-streaming-lakehouse). Contributors [Oleg Ivantsov](https://github.com/oiivantsov)
 
 - [RELATE](https://github.com/datatribe-collective-labs/agritech) Which crops grow well together? Explore a proposed planting system that combines soil, weather and plant data using Airflow and PostgreSQL. [Repository](https://github.com/datatribe-collective-labs/agritech). Contributors [Matthew Utti](https://github.com/fredie7), [Jana Lumi](https://github.com/JanaLumi), [Kwabena Owusu Asante](https://github.com/kowusuasante)
 
