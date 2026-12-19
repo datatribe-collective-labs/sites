@@ -1,0 +1,41 @@
+# DataTribe Collective
+
+> DataTribe Collective is an independent community in Finland where people build data and AI projects, review each other’s work and share results at technical meetups.
+
+Founded in 2023. Engineers, domain experts and career changers take part. The 2027 programme is a proposal. See Meetup for confirmed dates.
+
+## Community
+
+- [About and team](https://www.datatribecollective.com/#about)
+
+- [Project discussions](https://www.datatribecollective.com/#work)
+
+- [Data & AI engineering practice](https://www.datatribecollective.com/#practice)
+
+- [Events and mentoring](https://www.datatribecollective.com/#events)
+
+- [Partnerships](https://www.datatribecollective.com/#partners)
+
+## Selected work
+
+- [Helsinki in motion](https://datatribe.substack.com/p/building-a-real-time-transport-lakehouse) by Oleg Ivantsov. How do you turn two million vehicle updates into a record of how Helsinki moves? Follow the data from live positions to a transport lakehouse.
+
+- [RELATE](https://github.com/datatribe-collective-labs/agritech) by DataTribe Collective Labs. Which crops grow well together? Explore a proposed planting system that combines soil, weather and plant data using Airflow and PostgreSQL.
+
+- [Reading the Premier League](https://datatribe.substack.com/p/football-analytics) by Matthew Utti & Krishna Annugula. What can a season of football tell us beyond the final score? Start with match data and follow the team’s engineering decisions.
+
+## Participate
+
+- [Discord](https://discord.com/invite/n2kgtMEbTf)
+
+- [Meetup](https://www.meetup.com/datatribe-meetup-group/)
+
+- [Mentor or teach](https://docs.google.com/forms/d/e/1FAIpQLSe6q-JbKexdvk8He5LqF_Wb0fEk3i6XmaDByglOZn0nq4NO9g/viewform)
+
+- [Propose a partnership](https://docs.google.com/forms/d/1Im5jrUTFzbAwki9cyxR8B2C3uyim8zmMPmeb7yLwq3Q/viewform)
+
+- [GitHub](https://github.com/datatribe-collective-labs)
+
+- [LinkedIn](https://www.linkedin.com/company/datatribe-collective/)
+
+- [Substack](https://datatribe.substack.com/)
