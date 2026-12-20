@@ -10,7 +10,7 @@ Founded in 2023. See LinkedIn and Meetup for event announcements.
 
 - [Project discussions](https://www.datatribecollective.com/#work)
 
-- [Data & AI engineering practice](https://www.datatribecollective.com/#practice)
+- [Learning and 2027 scholarships](https://www.datatribecollective.com/#practice)
 
 - [Events and mentoring](https://www.datatribecollective.com/#events)
 
@@ -32,6 +32,8 @@ Founded in 2023. See LinkedIn and Meetup for event announcements.
 
 - [04 / Sports analytics](https://www.datatribecollective.com/reading-the-premier-league.html)
 
+- [DataTribe Scholarships / 2027 cohort](https://www.datatribecollective.com/scholarships.html)
+
 ## Selected work
 
 - [Orion digital twin](https://github.com/datatribe-collective-labs/telemetry) How closely can a simulation follow Orion around the Moon? Compare the model’s flight path with NASA/JPL data from Artemis II and explore simulated battery charge, temperature and radio contact. [Repository](https://github.com/datatribe-collective-labs/telemetry). Contributors [Rafaela Schroeder](https://github.com/rkschroeder), [Eveliina Vesala](https://github.com/eveliinavesala)
@@ -50,7 +52,7 @@ Founded in 2023. See LinkedIn and Meetup for event announcements.
 
 - [Mentor or teach](https://docs.google.com/forms/d/e/1FAIpQLSe6q-JbKexdvk8He5LqF_Wb0fEk3i6XmaDByglOZn0nq4NO9g/viewform)
 
-- [Propose a partnership](https://docs.google.com/forms/d/1Im5jrUTFzbAwki9cyxR8B2C3uyim8zmMPmeb7yLwq3Q/viewform)
+- [Partnerships · hello@datatribecollective.com](mailto:hello@datatribecollective.com)
 
 - [GitHub](https://github.com/datatribe-collective-labs)
 
